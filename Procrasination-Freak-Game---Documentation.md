@@ -10,8 +10,10 @@
 * Game Play(1)
 * Game Play(2)
 
-
-
+* Concept Statement
+* Target Audience
+* Game Information (finalized)
+* Level Design
 
 
 
@@ -80,12 +82,27 @@ As this point, the old thoughts didn't work, and the project is stucked. I made 
 So the design questions are:
 - What would be a great metaphor of "procrastination"? How to playfully embody the concept Procrastination? In what small way can the essence of procrastination be captured and put into the game?
 - What is the creator’s attitude towards the theme procrastination?
-- What message are players expected to take from the the game when they finished playing?
-As the brainstorming goes on, I found more reference/design precedents like [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>, [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) and [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw). The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini games based on the procrastinating behavior. So I created the second version of my game structure.
+- What message are players expected to take from the the game when they finished playing?<p>
+As the brainstorming goes on, I found more reference/design precedents like [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>, [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) and [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw). The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini games based on the procrastinating behavior. So I created the second version of my game structure.</p>
 ![flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/flow.png?raw=true)
 - Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
 - In each level, players are lured to procrastinate. There are multiple ways to lure people into making wrong decisions(procrastinate), for example, make the button flys away and unable to click on.
 - 2 storylines. Normal/Procrastinate. The Procrastinate line contains multiple mini games. Draw the inevitable outcomes(final scene).
 - Snake and Ladders: if the player lost at the last step, he would lose more than the last step, but also the previous steps he walked. (Procrastinators become lonely spectators at their own lives)
 
+(some brainstorming sketches)
+![brainstorming](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/brainstorming.jpg?raw=true)
+
+### Concept Statement
+Procrastination Freak is a simulation puzzle game that tells the story of a procrastinator. In this game, the player would be navigated through the procrastinator’s life, and the player will have to try not to procrastinate to win.
+
+### Project Purpose
+We are all procrastinators somehow, no matter we are ordinary people or celebrities.
+The ultimate goal of the project is to let people realize that procrastination is harmful and should be avoided, in a humorous way.
+
+### Game Information (finalized)
+Genre: Simulation, Puzzle, Independent Game <br/>
+Platform: PC/ Web <br/>
+Description:
+Procrastination Freak is a game that tells the story of a procrastinators daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within limited time.
 
