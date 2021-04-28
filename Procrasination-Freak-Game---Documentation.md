@@ -84,8 +84,8 @@ As this point, the old thoughts didn't work, and the project is stucked. I made 
 - What would be a great metaphor of "procrastination"? How to playfully embody the concept Procrastination? In what small way can the essence of procrastination be captured and put into the game?
 - What is the creator’s attitude towards the theme procrastination?
 - What message are players expected to take from the the game when they finished playing?
-<p>
-As the brainstorming goes on, I found more reference/design precedents like [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s), [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) and [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw). The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini games based on the procrastinating behavior. So I created the second version of my game structure.</p>
+
+As the brainstorming goes on, I found more reference/design precedents like [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s), [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) and [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw). The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini games based on the procrastinating behavior. So I created the second version of my game structure.
 
 ![flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/flow.png?raw=true)
 - Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
