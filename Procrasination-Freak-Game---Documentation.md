@@ -23,9 +23,14 @@ The theme, of course, determines that the game would be more like a social impac
 
 ### Design Precedents
 1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)
+A storytelling indie game that shows the collapse and the redemption of a person who suffers depression.
+
 
 2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)
+![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
 
-3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)
-![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)
+
+
+3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>
+![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)
 Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.
