@@ -1,20 +1,22 @@
 **INDEX** 
 
-➢ Ideation
-* Inspiration
+➢ 
+* Inspiration & Ideation
 * Iteration
-* Finalized Idea -  social impact
+* Finalized Idea - social impact
 
-➢ Research
+➢ Research & Brainstorming
 * Design Precedents
 * Game Structure
-* GamePlay
+
+* GamePlay(developing)
 
 
 
 
-This is the full documentation of the developing process of independent game Procrastination Freak. 
+This is the full documentation of the developing process of independent game Procrastination Freak. The documentation is written chronologically.
 
+### Inpiration & Ideation
 The initial game idea is inspired by [the video "high ping life"](https://www.youtube.com/watch?v=yY_sZf7Z20o). The video describes the situation that online game players are familiar with, which is, when the internet connection is unstable, whatever the player does in the game would be delayed.
 
 Start from there, the creator brainstormed on the concept "procrastinate". We are all procrastinators somehow, no matter we are ordinary people or celebrities. [TED Talk: Inside the mind of a master of procrastinator - by Tim Urban](https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator/transcript#t-831785) is a great reference. As an indie game designer, we thought it might be interesting to make a game based on "procrastination". 
@@ -30,8 +32,6 @@ A storytelling indie game that shows the collapse and the redemption of a person
 - The way how the story is told, started from the interior scene, driven by interaction
 - The character can interact with the environment, and the interaction changes along with the emotion/mood
 - The low-poly art style and the top-down view
-
-
 
 2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>
 ![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
@@ -52,12 +52,19 @@ Florence is more like a interactive storybook than a game. In Florence, there's 
 4.[Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)
 It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", it's a humorous and apt metaphor.
 
+5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)
+A bunch of mini games tells the story of the crazy life of an ordinary person.
+
 ### Game Structure
 At the beginning the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
-![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force.png?raw=true)
+![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force_.png?raw=true)
 There are other detailed ideas for the distraction items, like the image displayed above, when player comes closer to the item, the "attracting force" is relatively stronger.
 ![old flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/old%20flow.png?raw=true)
 Also, as for the original game structure/storyline, it was like a fantasy, or an adventure of a different world. There were 2 worlds: the daily life and the different dimension, and the game process was, if the player failed to meet the goal(walk to the destination of the maze) in the daily routine, he would be sent to a different dimesion where he had to face some other challenges, he has to pass those challenges in order to go back to his daily life, thus win the whole game.
 However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. Soon later this idea was abandoned.
+
+
+### Game Play(developing)
+As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. I 
