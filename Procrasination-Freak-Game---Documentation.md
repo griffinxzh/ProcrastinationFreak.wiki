@@ -1,8 +1,12 @@
-**INDEX**
+**INDEX** 
+
+➢ Ideation
 * Inspiration
 * Iteration
 * Finalized Idea -  social impact
 
+➢ Research
+* Design Precedents
 * Game Structure
 * GamePlay
 
@@ -17,3 +21,11 @@ Start from there, the creator brainstormed on the concept "procrastinate". We ar
 
 The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my idea towards "procrasitination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "prcrastination is bad", in this project, I'm going to emphasize that idea, in an humorous way.
 
+### Design Precedents
+1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)
+
+2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)
+
+3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)
+![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)
+Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.
