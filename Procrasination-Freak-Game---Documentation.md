@@ -27,7 +27,7 @@ Start from there, the creator brainstormed on the concept "procrastinate". We ar
 The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my idea towards "procrasitination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "prcrastination is bad", in this project, I'm going to emphasize that idea, in an humorous way.
 
 ### Design Precedents
-1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>
+_1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>_
 ![PKoMD](https://cdn.akamai.steamstatic.com/steam/apps/613450/capsule_616x353.jpg?t=1567704497)
 ![PKoMD](https://img.yxbao.com/game/201706/20/c26f20db3e.jpg)<br/>
 A storytelling indie game that shows the collapse and the redemption of a person who suffers depression.
@@ -36,7 +36,7 @@ A storytelling indie game that shows the collapse and the redemption of a person
 - The character can interact with the environment, and the interaction changes along with the emotion/mood
 - The low-poly art style and the top-down view
 
-2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>
+_2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>_
 ![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
 ![Unheard2](https://assets2.rockpapershotgun.com/unheard_Y4jD7KC.jpg/BROK/resize/880%3E/format/jpg/quality/80/unheard_Y4jD7KC.jpg)<br/>
 Non-linear storytelling detective game, puzzle game, the clues are in the recorded conversation.
@@ -47,21 +47,27 @@ technical stuff)
 
 
 
-3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>
+_3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>_
 ![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)<br/>
 #### Analysis/what can be learned：
 Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
 
-4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)
-It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", it's a humorous and apt metaphor.
+_4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)_<br/>
+![fart](https://www.honestgamers.com/images/assets/58/T/40754/1.jpg)<br/>
+It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", which is a humorous and apt metaphor. 
 
-5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)
-A bunch of mini games tells the story of the crazy life of an ordinary person.
+_5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)_<br/>
+![IC](https://lh3.googleusercontent.com/proxy/KbrFZJEzIHu2mxCTMWByEc35uhfT_4GBjVMN7MTH7ahoOIi4K_SB1zx9LJ7tdgoDybB7F-He6vYIt5c2CFs6-MPWp8Tvt29wtQ)
+![IC2](https://gamefabrique.com/storage/screenshots/ps/incredible-crisis-03.png)<br/>
+A bunch of mini games tells the story of the crazy life of an ordinary person. The game is level based. 
 
-6. [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw)
+_6. [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw)_<br/>
+![dream](http://www.molleindustria.org/everydaythesamedream/every.png)<br/>
 A short, 2D art game that puts the player in the role of a man whose life is about to change.
 
-7. [Don't Shit your Pants](https://www.youtube.com/watch?v=grx-myuUZMU)
+_7. [Don't Shit your Pants](https://www.youtube.com/watch?v=grx-myuUZMU)_<br/>
+![shit](https://gamesolutions.efzeven.nl/images/dontshityourpants-walkthrough.png)<br/>
+It's like a hilarious prank. Players type words to tell the character what to do. The lose scene is funny and impressive.
 
 
 ### Game Structure (1)
