@@ -45,7 +45,7 @@ technical stuff)
 
 
 3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>
-![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)br/<>
+![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)<br/>
 #### Analysis/what can be learned：
 Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
 
@@ -59,12 +59,14 @@ A bunch of mini games tells the story of the crazy life of an ordinary person.
 At the beginning the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
-![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force_.png?raw=true)
+![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force_.png?raw=true)<br/>
 There are other detailed ideas for the distraction items, like the image displayed above, when player comes closer to the item, the "attracting force" is relatively stronger.
-![old flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/old%20flow.png?raw=true)
+![old flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/old%20flow.png?raw=true)<br/>
 Also, as for the original game structure/storyline, it was like a fantasy, or an adventure of a different world. There were 2 worlds: the daily life and the different dimension, and the game process was, if the player failed to meet the goal(walk to the destination of the maze) in the daily routine, he would be sent to a different dimesion where he had to face some other challenges, he has to pass those challenges in order to go back to his daily life, thus win the whole game.
 However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. Soon later this idea was abandoned.
 
 
 ### Game Play(developing)
-As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. I 
+As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. After discussing with my classmates, I got some valueble feedback:
+- The obstacle in the game mechanism is [distractions], what is important is to define HOW HARD to avoid the distractions.
+- The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example: you wasted how much time on something unnecessary)
