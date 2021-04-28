@@ -26,14 +26,25 @@ The theme, of course, determines that the game would be more like a social impac
 ![PKoMD](https://cdn.akamai.steamstatic.com/steam/apps/613450/capsule_616x353.jpg?t=1567704497)
 ![PKoMD](https://img.yxbao.com/game/201706/20/c26f20db3e.jpg)
 A storytelling indie game that shows the collapse and the redemption of a person who suffers depression.
+Analysis (What can be learned from it):
+- The way how the story is told, started from the interior scene, driven by interaction
+- The character can interact with the environment, and the interaction changes along with the emotion/mood
+- The low-poly art style and the top-down view
+
 
 
 2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>
 ![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
-![Unheard2](https://cdn.i-scmp.com/sites/default/files/d8/images/2019/04/09/moverooms.gif)
+![Unheard2](https://assets2.rockpapershotgun.com/unheard_Y4jD7KC.jpg/BROK/resize/880%3E/format/jpg/quality/80/unheard_Y4jD7KC.jpg)
+Non-linear storytelling detective game, puzzle game, the clues are in the recorded conversation
+Analysis/ what can be learned from it：
+- art style & UI, the top-down
+- This one is not heavy on in-game interaction (could be a way to avoid too much
+technical stuff)
 
 
 
 3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>
 ![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)
-Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.
+Analysis/what can be learned：
+Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
