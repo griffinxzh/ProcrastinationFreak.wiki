@@ -12,7 +12,7 @@
 
 * Concept Statement
 * Target Audience
-* Game Information (finalized)
+* Game Information
 * Level Design
 
 
@@ -103,7 +103,15 @@ Procrastination Freak is a simulation puzzle game that tells the story of a proc
 We are all procrastinators somehow, no matter we are ordinary people or celebrities.
 The ultimate goal of the project is to let people realize that procrastination is harmful and should be avoided, in a humorous way.
 
-### Game Information (finalized)
+### Target Audience
+Since that the the project is a small indie game instead of a large-scaled commercial game created by a game company, the target audience of Procrasitnation Freak might not be clearly defined. Usually indie games focuses more on being creative on game mechanisms instead of commercial purpose, and games like that are like experimental products, they are put out there at game exhibition/showcase or published on Steam before they find their fans, which is their target audience. Based on the research of the design precedents, the target audience might be:
+* People who look for novel experience 
+* People who have procrastination experience 
+* Puzzle game players([demographic](https://www.aarki.com/insights/category-insights-casual-puzzle-games-user-demographics))
+* Casual game players
+
+
+### Game Information
 Genre: Simulation, Puzzle, Independent Game <br/>
 Platform: PC/ Web <br/>
 Description:
