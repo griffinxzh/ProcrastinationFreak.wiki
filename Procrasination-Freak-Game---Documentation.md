@@ -7,9 +7,10 @@
 
 ➢ Research & Brainstorming
 * Design Precedents
-* Game Structure
+* Game Play(1)
+* Game Play(2)
 
-* GamePlay(developing)
+
 
 
 
@@ -49,13 +50,19 @@ technical stuff)
 #### Analysis/what can be learned：
 Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
 
-4.[Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)
+4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)
 It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", it's a humorous and apt metaphor.
 
 5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)
 A bunch of mini games tells the story of the crazy life of an ordinary person.
 
-### Game Structure
+6. [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw)
+A short, 2D art game that puts the player in the role of a man whose life is about to change.
+
+7. [Don't Shit your Pants](https://www.youtube.com/watch?v=grx-myuUZMU)
+
+
+### Game Structure (1)
 At the beginning the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
@@ -66,7 +73,19 @@ Also, as for the original game structure/storyline, it was like a fantasy, or an
 However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. Soon later this idea was abandoned.
 
 
-### Game Play(developing)
-As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. After discussing with my classmates, I got some valueble feedback:
+### Game Structure (2)
+As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. After discussing with my classmates, I got some valuable feedback:
 - The obstacle in the game mechanism is [distractions], what is important is to define HOW HARD to avoid the distractions.
-- The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example: you wasted how much time on something unnecessary)
+- The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example: you wasted how much time on something unnecessary).
+So the design questions are:
+- What would be a great metaphor of "procrastination"? How to playfully embody the concept Procrastination? In what small way can the essence of procrastination be captured and put into the game?
+- What is the creator’s attitude towards the theme procrastination?
+- What message are players expected to take from the the game when they finished playing?
+As the brainstorming goes on, I found more reference/design precedents like [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>, [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) and [Everyday the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw). The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini games based on the procrastinating behavior. So I created the second version of my game structure.
+![flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/flow.png?raw=true)
+- Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
+- In each level, players are lured to procrastinate. There are multiple ways to lure people into making wrong decisions(procrastinate), for example, make the button flys away and unable to click on.
+- 2 storylines. Normal/Procrastinate. The Procrastinate line contains multiple mini games. Draw the inevitable outcomes(final scene).
+- Snake and Ladders: if the player lost at the last step, he would lose more than the last step, but also the previous steps he walked. (Procrastinators become lonely spectators at their own lives)
+
+
