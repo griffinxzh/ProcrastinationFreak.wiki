@@ -22,12 +22,15 @@ Start from there, the creator brainstormed on the concept "procrastinate". We ar
 The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my idea towards "procrasitination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "prcrastination is bad", in this project, I'm going to emphasize that idea, in an humorous way.
 
 ### Design Precedents
-1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)
+1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>
+![PKoMD](https://cdn.akamai.steamstatic.com/steam/apps/613450/capsule_616x353.jpg?t=1567704497)
+![PKoMD](https://img.yxbao.com/game/201706/20/c26f20db3e.jpg)
 A storytelling indie game that shows the collapse and the redemption of a person who suffers depression.
 
 
-2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)
+2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>
 ![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
+![Unheard2](https://cdn.i-scmp.com/sites/default/files/d8/images/2019/04/09/moverooms.gif)
 
 
 
