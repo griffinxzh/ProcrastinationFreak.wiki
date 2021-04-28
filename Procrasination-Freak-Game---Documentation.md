@@ -49,11 +49,15 @@ technical stuff)
 #### Analysis/what can be learned：
 Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
 
+4.[Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)
+It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", it's a humorous and apt metaphor.
 
 ### Game Structure
 At the beginning the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
-In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction(game console), and the real character would repeat the trace of the shadow's movement. The winning condition is letting the real character reaching the destination without being distracted. 
+In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
+![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force.png?raw=true)
+There are other detailed ideas for the distraction items, like the image displayed above, when player comes closer to the item, the "attracting force" is relatively stronger.
 ![old flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/old%20flow.png?raw=true)
 Also, as for the original game structure/storyline, it was like a fantasy, or an adventure of a different world. There were 2 worlds: the daily life and the different dimension, and the game process was, if the player failed to meet the goal(walk to the destination of the maze) in the daily routine, he would be sent to a different dimesion where he had to face some other challenges, he has to pass those challenges in order to go back to his daily life, thus win the whole game.
-However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. 
+However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. Soon later this idea was abandoned.
