@@ -8,7 +8,7 @@
 * [Project Purpose](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#project-purpose)
 * [Target Audience](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#target-audience)
 * [Game Information](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#game-information)
-* [Level Design](github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#level-design)
+* [Level Design](http://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#level-design)
 
 
 
