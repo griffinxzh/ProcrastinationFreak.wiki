@@ -121,5 +121,31 @@ Since that the the project is a small indie game instead of a large-scaled comme
 Genre: Simulation, Puzzle, Independent Game <br/>
 Platform: PC/ Web <br/>
 Description:
-Procrastination Freak is a game that tells the story of a procrastinators daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within limited time.
+Procrastination Freak is a game that tells the story of a procrastinators daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within limited time.<br/>
+Made with Unity.
 
+### Level Design
+_**Level 1: Get up**_ ([play](https://zihanxu.itch.io/pf-level1)) <br/>
+What is the biggest challenge at early morning?
+* Goal: Turn off the alarm clock and get out of bed. 
+* Obstacle: You are too sleepy to open your eyes.
+* How to Overcome: Rub open your eyes and press the "turn off" button.
+In this level, "turn off" button is deliberately put at the border of the screen so it won't be notice by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
+
+<br/>Player Feedback:
+- Change [stop] button to [turn off]
+- Reduce the gravity of eyelid
+- Need instructions on how to play (in development)
+
+
+_**Level 2: Work**_ ([play](https://zihanxu.itch.io/pf-level2)) <br/>
+What is your biggest distraction while you are working?
+* Goal: Finish your work on time. 
+* Obstacle: Social media info keeps poping up and it will block your screen.
+* How to Overcome: Clear your screen and uninstall the social media app.
+I'm faking this puzzle game into a simulation game.
+<br/>Player Feedback:
+- The main color and the options are different, it might be part of the design, but it might make player frustrated.
+- The ratio of the scene is not locked, and it varies in different browser
+
+(To be Continued)
