@@ -143,8 +143,9 @@ What is your biggest distraction while you are working?
 * Goal: Finish your work on time. 
 * Obstacle: Social media info keeps poping up and it will block your screen.
 * How to Overcome: Clear your screen and uninstall the social media app.
-I'm faking this puzzle game into a simulation game.
-<br/>Player Feedback:
+I'm faking this puzzle game into a simulation game.<br/>
+
+Player Feedback:
 - The main color and the options are different, it might be part of the design, but it might make player frustrated.
 - The ratio of the scene is not locked, and it varies in different browser
 
