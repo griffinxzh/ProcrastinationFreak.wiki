@@ -1,32 +1,27 @@
 **INDEX** 
 
-➢ 
-* Inspiration & Ideation
-* Iteration
-* Finalized Idea - social impact
-
-➢ Research & Brainstorming
-* Design Precedents
-* Game Play(1)
-* Game Play(2)
-
-* Concept Statement
-* Target Audience
-* Game Information
-* Level Design
+* [Inspiration & Ideation](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#inpiration--ideation)
+* [Design Precedents](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#design-precedents)
+* [Game Structure (1)](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#game-structure-1)
+* [Game Structure (2)](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#game-structure-2)
+* [Concept Statement](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#concept-statement)
+* [Project Purpose](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#project-purpose)
+* [Target Audience](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#target-audience)
+* [Game Information](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#game-information)
+* [Level Design](github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation/_edit#level-design)
 
 
 
 This is the full documentation of the developing process of independent game Procrastination Freak. The documentation is written chronologically.
 
-### Inpiration & Ideation
+### ➢ Inpiration & Ideation
 The initial game idea is inspired by [the video "high ping life"](https://www.youtube.com/watch?v=yY_sZf7Z20o). The video describes the situation that online game players are familiar with, which is, when the internet connection is unstable, whatever the player does in the game would be delayed.
 
 Start from there, the creator brainstormed on the concept "procrastinate". We are all procrastinators somehow, no matter we are ordinary people or celebrities. [TED Talk: Inside the mind of a master of procrastinator - by Tim Urban](https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator/transcript#t-831785) is a great reference. As an indie game designer, we thought it might be interesting to make a game based on "procrastination". 
 
 The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my idea towards "procrasitination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "prcrastination is bad", in this project, I'm going to emphasize that idea, in an humorous way.
 
-### Design Precedents
+### ➢ Design Precedents
 _1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>_
 ![PKoMD](https://cdn.akamai.steamstatic.com/steam/apps/613450/capsule_616x353.jpg?t=1567704497)
 ![PKoMD](https://img.yxbao.com/game/201706/20/c26f20db3e.jpg)<br/>
@@ -70,7 +65,7 @@ _7. [Don't Shit your Pants](https://www.youtube.com/watch?v=grx-myuUZMU)_<br/>
 It's like a hilarious prank. Players type words to tell the character what to do. The lose scene is funny and impressive.
 
 
-### Game Structure (1)
+### ➢ Game Structure (1)
 At the beginning the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
@@ -81,7 +76,7 @@ Also, as for the original game structure/storyline, it was like a fantasy, or an
 However as the iteration goes on, more problems are revealed. The game structure sounds like rewarding procrastination, which seems contrary to the ultimate goal of the game - make players stop procrastinating in their real lives. Soon later this idea was abandoned.
 
 
-### Game Structure (2)
+### ➢ Game Structure (2)
 As this point, the old thoughts didn't work, and the project is stucked. I made a big decision to start over. After discussing with my classmates, I got some valuable feedback:
 - The obstacle in the game mechanism is [distractions], what is important is to define HOW HARD to avoid the distractions.
 - The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example: you wasted how much time on something unnecessary).
@@ -102,14 +97,14 @@ As the brainstorming goes on, I found more reference/design precedents like [Flo
 (some brainstorming sketches)
 ![brainstorming](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/brainstorming.jpg?raw=true)
 
-### Concept Statement
+### ➢ Concept Statement
 Procrastination Freak is a simulation puzzle game that tells the story of a procrastinator. In this game, the player would be navigated through the procrastinator’s life, and the player will have to try not to procrastinate to win.
 
-### Project Purpose
+### ➢ Project Purpose
 We are all procrastinators somehow, no matter we are ordinary people or celebrities.
 The ultimate goal of the project is to let people realize that procrastination is harmful and should be avoided, in a humorous way.
 
-### Target Audience
+### ➢ Target Audience
 Since that the the project is a small indie game instead of a large-scaled commercial game created by a game company, the target audience of Procrasitnation Freak might not be clearly defined. Usually indie games focuses more on being creative on game mechanisms instead of commercial purpose, and games like that are like experimental products, they are put out there at game exhibition/showcase or published on Steam before they find their fans, which is their target audience. Based on the research of the design precedents, the target audience might be:
 * People who look for novel experience 
 * People who have procrastination experience 
@@ -117,14 +112,14 @@ Since that the the project is a small indie game instead of a large-scaled comme
 * Casual game players
 
 
-### Game Information
+### ➢ Game Information
 Genre: Simulation, Puzzle, Independent Game <br/>
 Platform: PC/ Web <br/>
 Description:
 Procrastination Freak is a game that tells the story of a procrastinators daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within limited time.<br/>
 Made with Unity.
 
-### Level Design
+### ➢ Level Design
 _**Level 1: Get up**_ ([play](https://zihanxu.itch.io/pf-level1)) <br/>
 What is the biggest challenge at early morning?
 * Goal: Turn off the alarm clock and get out of bed. 
