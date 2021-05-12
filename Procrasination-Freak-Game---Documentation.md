@@ -12,14 +12,14 @@
 
 
 
-This is the full documentation of the developing process of independent game Procrastination Freak. The documentation is written chronologically.
+This is the full documentation of the developing process of the independent game Procrastination Freak. The documentation is written chronologically.
 
 ### ➢ Inpiration & Ideation
 The initial game idea is inspired by [the video "high ping life"](https://www.youtube.com/watch?v=yY_sZf7Z20o). The video describes the situation that online game players are familiar with, which is, when the internet connection is unstable, whatever the player does in the game would be delayed.
 
-Start from there, the creator brainstormed on the concept "procrastinate". We are all procrastinators somehow, no matter we are ordinary people or celebrities. [TED Talk: Inside the mind of a master of procrastinator - by Tim Urban](https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator/transcript#t-831785) is a great reference. As an indie game designer, we thought it might be interesting to make a game based on "procrastination". 
+Start from there, the creator brainstormed on the concept of "procrastinate". We are all procrastinators somehow, no matter we are ordinary people or celebrities. [TED Talk: Inside the mind of a master of procrastinator - by Tim Urban](https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator/transcript#t-831785) is a great reference. As an indie game designer, we thought it might be interesting to make a game based on "procrastination". 
 
-The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my idea towards "procrasitination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "prcrastination is bad", in this project, I'm going to emphasize that idea, in an humorous way.
+The theme, of course, determines that the game would be more like a social impact game other than pure entertainment. So it leads to another question: What is the creator's attitude towards the theme? Or, should I express my attitude towards "procrastination"? In some of my past projects, sometimes I prefer to simply tell the story without showing my attitude, and let the audience do the comprehension. Eventually, since that we all have the common sense that "procrastination is bad", in this project, I'm going to emphasize that idea, in a humorous way.
 
 ### ➢ Design Precedents
 _1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>_
@@ -116,7 +116,7 @@ Since that the the project is a small indie game instead of a large-scaled comme
 Genre: Simulation, Puzzle, Independent Game <br/>
 Platform: PC/ Web <br/>
 Description:
-Procrastination Freak is a game that tells the story of a procrastinators daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within limited time.<br/>
+Procrastination Freak is a game that tells the story of a procrastinator's daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason of procrastination and overcome it within a limited time.<br/>
 Made with Unity.
 
 ### ➢ Level Design
@@ -125,7 +125,7 @@ What is the biggest challenge at early morning?
 * Goal: Turn off the alarm clock and get out of bed. 
 * Obstacle: You are too sleepy to open your eyes.
 * How to Overcome: Rub open your eyes and press the "turn off" button.
-In this level, "turn off" button is deliberately put at the border of the screen so it won't be notice by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
+In this level, the "turn off" button is deliberately put at the border of the screen so it won't be noticed by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
 
 <br/>Player Feedback:
 - Change [stop] button to [turn off]
@@ -136,12 +136,15 @@ In this level, "turn off" button is deliberately put at the border of the screen
 _**Level 2: Work**_ ([play](https://zihanxu.itch.io/pf-level2)) <br/>
 What is your biggest distraction while you are working?
 * Goal: Finish your work on time. 
-* Obstacle: Social media info keeps poping up and it will block your screen.
+* Obstacle: Social media info keeps popping up and it will block your screen.
 * How to Overcome: Clear your screen and uninstall the social media app.
 I'm faking this puzzle game into a simulation game.<br/>
 
 Player Feedback:
-- The main color and the options are different, it might be part of the design, but it might make player frustrated.
+- The main color and the options are different, it might be part of the design, but it might make the player frustrated.
 - The ratio of the scene is not locked, and it varies in different browser
 
-(To be Continued)
+_**Level 3: The Hangout**_ ([play](https://zihanxu.itch.io/pf-level3)) <br/>
+* Goal: Take your friend out of your house for the movie night
+* Obstacle: Your friends procrastinates leaving your house
+* How to Overcome: Talk to your friend in the right way to hurry her up
