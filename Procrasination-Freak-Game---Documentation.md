@@ -31,7 +31,7 @@ However as the iteration goes on, more problems are revealed. The game structure
 ----------
  ## Week 2
 ### ➢ Peer Feedback
-As this point, the old thoughts didn't work, and the project is stuck. I made a big decision to start over. After discussing with my classmates, I got some valuable feedback:
+At this point, the old thoughts didn't work, and the project is stuck. I made a big decision to start over. After discussing with my classmates, I got some valuable feedback:
 - The obstacle in the game mechanism is [distractions], what is important is to define HOW HARD to avoid the distractions.
 - The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example you wasted how much time on something unnecessary).
 
@@ -82,16 +82,16 @@ To answer the design questions from last week, "What part of procrastination sho
 _3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>_
 ![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)<br/>
 #### Analysis/what can be learned：
-Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR. What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
+Florence is more like an interactive storybook than a game. In Florence, there's no win or lose, whatever the player does won't change the ending of the story. However, it still offers a great immersive experience even it's a mobile-based app instead of VR. What is intriguing is the INTERACTION itself, the way how players are guided through the story, as well as the EMOTION the story conveys.
 
 _4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)_<br/>
 ![fart](https://www.honestgamers.com/images/assets/58/T/40754/1.jpg)<br/>
-It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", which is a humorous and apt metaphor. 
+It's an Xbox game. The interaction is fun, players have to press and hold multiple buttons on the controller to "not fart", which is a humorous and apt metaphor. 
 
 _5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)_<br/>
 ![IC](https://lh3.googleusercontent.com/proxy/KbrFZJEzIHu2mxCTMWByEc35uhfT_4GBjVMN7MTH7ahoOIi4K_SB1zx9LJ7tdgoDybB7F-He6vYIt5c2CFs6-MPWp8Tvt29wtQ)
 ![IC2](https://gamefabrique.com/storage/screenshots/ps/incredible-crisis-03.png)<br/>
-A bunch of mini games tells the story of the crazy life of an ordinary person. The game is level based. 
+A bunch of mini-games tells the story of the crazy life of an ordinary person. The game is level-based. 
 
 
 ### ➢ General Storyline
@@ -130,6 +130,11 @@ Later I realize that "blurred view" seemed to be redundant, so it was deleted. T
 In this level, the "turn off" button is deliberately put at the border of the screen so it won't be noticed by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
 (sketch)
 ![wakeUp](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/wakeUp.png?raw=true)
+
+<br/>Player Feedback:
+- Change [stop] button to [turn off]
+- Reduce the gravity of the eyelid
+- Need instructions on how to play (in development)
 
 
 ----------
