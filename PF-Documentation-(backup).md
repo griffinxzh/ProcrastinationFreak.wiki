@@ -68,7 +68,7 @@ It's like a hilarious prank. Players type words to tell the character what to do
 
 
 ### ➢ Game Structure (1)
-At the beginning the game scene was like this.
+At the beginning, the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within certain amount of time. 
 ![force](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/force_.png?raw=true)<br/>
@@ -131,7 +131,7 @@ In this level, the "turn off" button is deliberately put at the border of the sc
 
 <br/>Player Feedback:
 - Change [stop] button to [turn off]
-- Reduce the gravity of eyelid
+- Reduce the gravity of the eyelid
 - Need instructions on how to play (in development)
 
 
