@@ -116,7 +116,6 @@ The game structure of [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJ
 
 ----------
  ## Week 6
-(lv1)
 ### ➢ Concept Statement (confirmed)
 Procrastination Freak is a simulation puzzle game that tells the story of a procrastinator. In this game, the player would be navigated through the procrastinator’s life, and the player will have to try not to procrastinate to win.
 
@@ -127,22 +126,59 @@ Later I realize that "blurred view" seemed to be redundant, so it was deleted. T
 * Goal: Turn off the alarm clock and get out of bed. 
 * Obstacle: You are too sleepy to open your eyes.
 * How to Overcome: Rub open your eyes and press the "turn off" button.
-In this level, the "turn off" button is deliberately put at the border of the screen so it won't be noticed by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
+In this level, the "turn off" button is deliberately put at the border of the screen so it won't be noticed by the player immediately. Players will have to try a couple of times before they find the right way to turn off the clock.
 (sketch)
 ![wakeUp](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/wakeUp.png?raw=true)
 
-<br/>Player Feedback:
-- Change [stop] button to [turn off]
-- Reduce the gravity of the eyelid
-- Need instructions on how to play (in development)
 
 
 ----------
  ## Week 7
+### ➢ Progress Report
+Design iteration: 
+* Change sprite: Add time [9:00] on the phone screen, when the alarm clock is snoozed and invoked, change the time to [9:10], each time add 10 minutes.
+
+Development:
+* Finished developing the mechanism mentioned in the blog from last week. The design iteration idea was compromised to the technical barrier.
+![lv1](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/lv1.png?raw=true)
+* Uploaded the Lv1 demo to itch.io
+
+### ➢ Player Feedback
+- Change [stop] button to [turn off]
+- Reduce the gravity of the eyelid
+- Need instructions on how to play
+- [bug] Game screen ratio is not locked, it wasn't supposed to be responsive to the browser's screen size.
+
 ----------
  ## Week 8
+### Design iteration:
+#### Designed the breakfast scene (discarded eventually). <br/>
+In the planned storyline, the next scene after getting up should be having breakfast. I brainstormed several potential excuses for procrastination(not really game mechanisms) related to breakfast, including cooking and eating.
+![breakfast](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/breakfast.png?raw=true)
+(image ↑ : Forgot to turn off the stove and burn the kitchen down/ Ate too slow so the food rot)
+Later I figured that those excuses were unconvincing. In the previous design, the trick is "lure the players into the trap(procrastination)", however in this breakfast situation, there's nowhere to set the trap. The breakfast scene was discarded then. <br/>
+#### Designed the work scene. <br/>
+The game is a series of daily life moments, and the daily life scenes don't have to be consecutive. So the next scene is the work scene.
+![work1](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/work1.jpg?raw=true)
+![work2](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/work2.jpg?raw=true)
+* Goal: Finish your job on the big screen within a limited time
+* Obstacle: [like] [dislike] [love] bubbles keep showing up and blocks the screen
+* How to Overcome: click to remove them ([like] doesn’t do anything special, clicking [dislike] would result in more bubbles showing up, so avoid clicking it, clicking [love] would remove a lot of bubbles, but they are rare and fleeting)
+
+Development:
+* Fixed the screen size problem.
+
+Target Audience Research:
+* 
+
+
+
+
 ----------
  ## Week 9
+### ➢ Progress Report
+Design
+
 ----------
  ## Week 10
 ----------
