@@ -1,4 +1,6 @@
+View [Procrastination Freak Official Website](https://htmlpreview.github.io/?https://github.com/griffinxzh/PF-microsite/blob/main/PF.html)<br/>
 This is the full documentation of the developing process of the independent game Procrastination Freak. The documentation is written chronologically.
+
 
 ----------
  ## Week 0
@@ -119,6 +121,10 @@ The game structure of [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJ
 ### ➢ Concept Statement (confirmed)
 Procrastination Freak is a simulation puzzle game that tells the story of a procrastinator. In this game, the player would be navigated through the procrastinator’s life, and the player will have to try not to procrastinate to win.
 
+### ➢ Project Purpose (confirmed)
+We are all procrastinators somehow, no matter we are ordinary people or celebrities.
+The ultimate goal of the project is to let people realize that procrastination is harmful and should be avoided, in a humorous way.
+
 ### ➢ Level 1 - Get out of bed
 Start from the beginning of the storyline, the first thing is to get out of bed. The original game mechanism is: (first-person perspective) the eye would open and close by itself periodically, and in order to imitate the sleepiness, the player has a blurred view, he/she has to rub the eye to make the view clear.
 
@@ -165,23 +171,52 @@ The game is a series of daily life moments, and the daily life scenes don't have
 * Obstacle: [like] [dislike] [love] bubbles keep showing up and blocks the screen
 * How to Overcome: click to remove them ([like] doesn’t do anything special, clicking [dislike] would result in more bubbles showing up, so avoid clicking it, clicking [love] would remove a lot of bubbles, but they are rare and fleeting)
 
-Development:
+### Development:
 * Fixed the screen size problem.
-
-Target Audience Research:
-* 
-
-
 
 
 ----------
  ## Week 9
-### ➢ Progress Report
-Design
+
+#### Target Audience Research:
+Since that the project is a small indie game instead of a large-scale commercial game created by a game company, and there are no similar games out there for reference, the target audience of Procrastination Freak might not be clearly defined. Usually, indie games focus more on being creative on game mechanisms instead of commercial purpose, and games like that are like experimental products, they are put out there at game exhibition/showcase or published on Steam before they find their fans, which is their target audience. Based on the research of the design precedents, the target audience might be:
+* People who look for the novel experience 
+* People who have procrastination experience 
+* Puzzle game players([demographic](https://www.aarki.com/insights/category-insights-casual-puzzle-games-user-demographics))
+* Casual game players
+
+#### GamePlay info (confirmed)
+* Genre: Simulation, Puzzle, Independent Game <br/>
+* Platform: PC/ Web <br/>
+* Description:
+Procrastination Freak is a game that tells the story of a procrastinator's daily life. The game contains various game mechanisms and multiple levels and each level is a moment of daily life scene. The player, as the procrastinator, would have to live through the challenges - to figure out what is the reason for procrastination and overcome it within a limited time.<br/>
+Made with Unity.
+
+#### Development
+Developed the [bubble generator] in Unity. [(watch demo video)](https://youtu.be/pYEAPYG4_uw)
 
 ----------
  ## Week 10
+#### Design:
+* Lv2: In-game PC screen <br/>
+Since the view-blocking [like] and [dislike] bubbles added difficulty to the level, the mini-game on the PC screen should be simple. Possible ideas are color-matching/match 3/simple math. Eventually, it is designed to be a color-matching game, and the lead character works as a colorist.
+![lv2](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/lv2.png?raw=true)<br/>
+
+#### Development:
+Finished level 2 with minimum art. 
+
+#### Player's Feedback
+- The main color and the options are different, it might be part of the design, but it might make the player frustrated.
+- The ratio of the scene is not locked, and it varies in different browser
 ----------
  ## Week 11
+#### Design:
+* Level 3: procrastinating before leaving home<br/>
+<p>One day I was washing my hands in the bathroom, I looked in the mirror and my cosmetics there and suddenly got the idea. I am the kind of person who would either wear no makeup or full makeup. Full makeup takes me a lot of time before leaving home. Another good excuse for procrastinating was found</p>
+<p>The initial idea of the game mechanism was a makeup simulator. There are lots of similar small games out there for reference, basically, players should put on makeup step by step. I was thinking about letting the player "hold" the lipstick (mouse press and hold) and draw the lip makeup on the face, but it is designed to be hard so it is almost impossible to draw the perfect lip, so the player has to erase and redo it, which takes more time(procrastinating).</p>
+<p>However, most of the time, doing makeup is a female thing, so the majority of male players may not be able to relate that situation to themselves. Since that the target audience is not only female players, I don't want male players to feel left out. </p>
+<p>The solution is, make the player a spectator. In this level, the player will have a procrastinator friend, and the player will be driven crazy by the procrastinating behavior.</p>
+
+
 ----------
  ## Week 12
