@@ -203,7 +203,7 @@ Since the view-blocking [like] and [dislike] bubbles added difficulty to the lev
 ![lv2](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/lv2.png?raw=true)<br/>
 
 #### Development:
-Finished level 2 with minimum art. 
+Finished level 2 with minimum art in Unity. 
 
 #### Player's Feedback
 - The main color and the options are different, it might be part of the design, but it might make the player frustrated.
@@ -215,8 +215,22 @@ Finished level 2 with minimum art.
 <p>One day I was washing my hands in the bathroom, I looked in the mirror and my cosmetics there and suddenly got the idea. I am the kind of person who would either wear no makeup or full makeup. Full makeup takes me a lot of time before leaving home. Another good excuse for procrastinating was found</p>
 <p>The initial idea of the game mechanism was a makeup simulator. There are lots of similar small games out there for reference, basically, players should put on makeup step by step. I was thinking about letting the player "hold" the lipstick (mouse press and hold) and draw the lip makeup on the face, but it is designed to be hard so it is almost impossible to draw the perfect lip, so the player has to erase and redo it, which takes more time(procrastinating).</p>
 <p>However, most of the time, doing makeup is a female thing, so the majority of male players may not be able to relate that situation to themselves. Since that the target audience is not only female players, I don't want male players to feel left out. </p>
-<p>The solution is, make the player a spectator. In this level, the player will have a procrastinator friend, and the player will be driven crazy by the procrastinating behavior.</p>
+<p>The solution is, making the player a spectator. In this level, the player will be driven crazy by the a procrastinator friend.</p>
+
+Level 3 is conversational-based, a choose your adventure game, the player plays the role of the friend whose goal is to send messages to the procrastinator who spent too much time dressing up before leaving home and tell her to hurry up.
+* Goal: choose what message to send to the procrastinator
+* Obstacle: There are a lot of messages and most of them are not helpful
+* How to Overcome: THINK ON what is the right message to hurry the procrastinator up
 
 
 ----------
  ## Week 12
+#### Design:
+Wrote the conversation between the player and the procrastinator. Still, in order to "lure the player into the trap", I carefully include unrelated but misleading information between the lines. The player will have to fail a couple of times to get more clues about the scenario. The consecutive failure itself conveys the ultimate message in this level: it would be super annoying to have a procrastinator friend. 
+
+#### Development:
+* Developed the game in Twine instead of Unity. Before Twine, I tried Unity, and it turns out that Twine is a way better solution in this case. Besides, integrating Twine stuff to Unity is troublesome and not worth the effort at this point, so I separated the 3 game levels.
+* Decorated the Twine file with HTML+CSS.
+
+#### Art:
+Add game art, sound effects and background music to all 3 levels.
