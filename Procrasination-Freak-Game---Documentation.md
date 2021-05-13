@@ -226,7 +226,7 @@ Level 3 is conversational-based, a choose your adventure game, the player plays 
 ----------
  ## Week 12
 #### Design:
-Wrote the conversation between the player and the procrastinator. Still, in order to "lure the player into the trap", I carefully include unrelated but misleading information between the lines. The player will have to fail a couple of times to get more clues about the scenario. The consecutive failure itself conveys the ultimate message in this level: it would be super annoying to have a procrastinator friend. 
+Wrote the conversation between the player and the procrastinator. Still, in order to "lure the player into the trap", I carefully include unrelated and misleading information between the lines. The player will have to fail a couple of times to get more clues about the scenario. The consecutive failure itself conveys the ultimate message in this level: it would be super annoying to have a procrastinator friend. 
 
 #### Development:
 * Developed the game in Twine instead of Unity. Before Twine, I tried Unity, and it turns out that Twine is a way better solution in this case. Besides, integrating Twine stuff to Unity is troublesome and not worth the effort at this point, so I separated the 3 game levels.
