@@ -58,7 +58,7 @@ technical stuff)
 ### ➢ Key Design Questions
 By analyzing design precedents and brainstorming, I figured out the key design questions:
 * What would be the perfect metaphor for procrastination? How to playfully embody the concept of Procrastination? In what small way can the essence of procrastination be captured and put into the game?<br/>
-_In other words, the problem of the [previous demo](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-game-structure-1) is: the game mechanism was supposed to convey the unique idea of "procrastination", but it didn't. The "be absorbed to something" mechanism is replaceable, it could be fit to other themes(for example, a spaceship gets absorbed into a black hole), thus it was dull._
+_In other words, the problem of the [previous demo](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-game-structure-1) is: the game mechanism was supposed to convey the unique idea of "procrastination", but it didn't. The "be absorbed to something" mechanism could be a fit to many other themes(for example, a spaceship gets absorbed into a black hole), thus it was dull._
 * What part of procrastination should be embedded in the game? What shouldn't? Should the reason for procrastination be explained in the game or not? In what way?
 
 
@@ -82,7 +82,7 @@ To answer the design questions from last week, "What part of procrastination sho
 _3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>_
 ![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)<br/>
 #### Analysis/what can be learned：
-Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
+Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR. What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
 
 _4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)_<br/>
 ![fart](https://www.honestgamers.com/images/assets/58/T/40754/1.jpg)<br/>
@@ -96,10 +96,7 @@ A bunch of mini games tells the story of the crazy life of an ordinary person. T
 
 ### ➢ General Storyline
 ![flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/flow.png?raw=true)
-- Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
-- In each level, players are lured to procrastinate. There are multiple ways to lure people into making wrong decisions(procrastinate), for example, make the button flys away and unable to click on.
-- 2 storylines. Normal/Procrastinate. The Procrastinate line contains multiple mini-games. Draw the inevitable outcomes(final scene).
-- Snake and Ladders: if the player lost at the last step, he would lose more than the last step, but also the previous steps he walked. (Procrastinators become lonely spectators in their own lives)
+
 
 ----------
  ## Week 5
@@ -108,16 +105,33 @@ A bunch of mini games tells the story of the crazy life of an ordinary person. T
 ![brainstorming](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/brainstorming.jpg?raw=true)
 
 ### ➢ Design Questions
+[The storyline](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-general-storyline) indicates that the player would live the normal daily life loop if he/she doesn't procrastinate (similar as [every day the same dream](https://www.youtube.com/watch?v=5L_pThrg3lw), in which the player should do something different to break the loop).
+But, What will happen if the player procrastinates? Enter into another dimension? But what is next?
 
-What will happen if the player fails
-- Enter into another dimension? But what is next?
 
-
-The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini-games based on procrastinating behavior. So I created the second version of my game structure.
+The game structure of [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s) would be a great fit for my project, and it would be a great idea to create a bunch of mini-games based on procrastinating behavior. To simplify the storyline:
+- Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
+- In each level, players are lured to procrastinate. There are multiple ways to lure people into making wrong decisions(procrastinate), for example, make the button flys away and unable to click on.
+- Snake and Ladders: if the player lost at the last step, he would lose more than the last step, but also the previous steps he walked. (Procrastinators become lonely spectators in their own lives)
 
 ----------
  ## Week 6
 (lv1)
+### ➢ Concept Statement (confirmed)
+Procrastination Freak is a simulation puzzle game that tells the story of a procrastinator. In this game, the player would be navigated through the procrastinator’s life, and the player will have to try not to procrastinate to win.
+
+### ➢ Level 1 - Get out of bed
+Start from the beginning of the storyline, the first thing is to get out of bed. The original game mechanism is: (first-person perspective) the eye would open and close by itself periodically, and in order to imitate the sleepiness, the player has a blurred view, he/she has to rub the eye to make the view clear.
+
+Later I realize that "blurred view" seemed to be redundant, so it was deleted. The confirmed game mechanism is:
+* Goal: Turn off the alarm clock and get out of bed. 
+* Obstacle: You are too sleepy to open your eyes.
+* How to Overcome: Rub open your eyes and press the "turn off" button.
+In this level, the "turn off" button is deliberately put at the border of the screen so it won't be noticed by the player at the beginning. Players will have to try several times before they find the right way to turn off the clock.
+(sketch)
+![wakeUp](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/wakeUp.png?raw=true)
+
+
 ----------
  ## Week 7
 ----------
