@@ -53,21 +53,34 @@ Non-linear storytelling detective game, puzzle game, the clues are in the record
 - This one is not heavy on in-game interaction (could be a way to avoid too much
 technical stuff)
 
-### ➢ Key Design Questions.
+### ➢ Key Design Questions
 By analyzing design precedents and brainstorming, I figured out the key design questions:
 * What would be the perfect metaphor for procrastination? How to playfully embody the concept of Procrastination? In what small way can the essence of procrastination be captured and put into the game?<br/>
-In other words, the problem of the previous demo is: 
+In other words, the problem of the [previous demo](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-game-structure-1) is: the game mechanism was supposed to convey the unique idea of "procrastination", but it didn't. The "be absorbed to something" mechanism is replaceable, it could be fit to other themes(for example, a spaceship gets absorbed into a black hole), thus it was dull.
 
+----------
 
  ## Week 3
+All previous demos were abandoned and the project is restarted.
+### ➢ Key Elements
+* Capture "procrastination" in a SMALL way。
+* Convey the emotion. Convey the idea "don't procrastinate" in an ABSURD AND HUMOROUS way.
+### ➢ General Idea
+* To lure the player into making wrong decisions(trap). In real-life scenes, people make small UNCONSCIOUS decisions to procrastinate.
+* Make things CONTRARY TO COMMON SENSE. [Cat Mario](https://www.youtube.com/results?search_query=cat+mario) is a good reference.
+
+
+
+
+
  ## Week 4
  ## Week 5
 
- ### Week 6
+ ## Week 6
 (lv1)
- ### Week 7
- ### Week 8
- ### Week 9
- ### Week 10
- ### Week 11
- ### Week 12
+ ## Week 7
+ ## Week 8
+ ## Week 9
+ ## Week 10
+ ## Week 11
+ ## Week 12
