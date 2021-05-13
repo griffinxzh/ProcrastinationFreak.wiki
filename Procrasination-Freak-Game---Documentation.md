@@ -1,23 +1,23 @@
 This is the full documentation of the developing process of the independent game Procrastination Freak. The documentation is written chronologically.
 
 ----------
- ### Week 0
+ ## Week 0
 Before 2021 Spring, the idea of "making a game about procrastination" was brought up by a group of 4. Inspired by the indie game [Me & Myself](https://store.steampowered.com/app/1207010/Me_and_myself/), we found it's interesting to have a body and a soul and make them respectively interact with the outer world in different ways. This is how "procrastination" works, for example, your soul is thinking about finishing the assignment but you body just can't help browsing through social media. 
 Eventually, I was the only one left and I continued this project all by myself. 
 
 ----------
- ### Week 1
-#### ➢ Inspiration
+ ## Week 1
+### ➢ Inspiration
 The initial game idea is inspired by [the video "high ping life"](https://www.youtube.com/watch?v=yY_sZf7Z20o). The video describes the situation that online game players are familiar with, which is, when the internet connection is unstable, whatever the player does in the game would be delayed.
 
 Start from there, the creator brainstormed on the concept of "procrastinate". We are all procrastinators somehow, no matter we are ordinary people or celebrities. [TED Talk: Inside the mind of a master of procrastinator - by Tim Urban](https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator/transcript#t-831785) is a great reference. As an indie game designer, we thought it might be interesting to make a game based on "procrastination". 
 
-#### ➢ Design Precedents
+### ➢ Design Precedents
 [Me & Myself](https://store.steampowered.com/app/1207010/Me_and_myself/)<br/>
 ![Me&myself](https://cdn.cloudflare.steamstatic.com/steam/apps/1207010/header.jpg?t=1578273686)<br/>
 Lily, a little girl who lost her parents in a car accident, lives in a big empty house. She really wants to have a friend with whom she could pass the tough time. One day, she finally gets a friend, from the mirror...
 
-#### ➢ Game Structure (1)
+### ➢ Game Structure (1)
 In the beginning, the game scene was like this.
 ![originalVer](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/original.png?raw=true)
 In the first prototype, the game is like a 2D platformer. In this version, the game scene is like a maze and the main character in the game would be distracted. There were 2 characters in the scene, the real character and its shadow(soul), the player controls the shadow to move to the destination while avoiding the distraction items(game console), and the real character would repeat the trace of the shadow's movement. If the real character get close to the game consoles, he would be attracted and attached to it and cannot move for a while. The winning condition is letting the real character reaching the destination within a certain amount of time. 
@@ -29,18 +29,39 @@ However as the iteration goes on, more problems are revealed. The game structure
 
 
 ----------
- ### Week 2
-#### ➢ Peer Feedback
+ ## Week 2
+### ➢ Peer Feedback
 I did a post-mortem to my abandoned demo, and a peer shared some valuable insights to the demo: Since that the goal is to avoid distraction, what really matters is defining HOW HARD it is to avoid the obstacles.
 
-#### ➢ More Design Precedents
-The brainstorming paused. I tried to seek inspiration from more design precedents.
+### ➢ More Design Precedents
+The brainstorming paused. I tried to seek inspiration from more design precedents.<br/>
+_1. [Please knock on my door](https://www.youtube.com/watch?v=KEA9vtenl3I)<br/>_
+![PKoMD](https://cdn.akamai.steamstatic.com/steam/apps/613450/capsule_616x353.jpg?t=1567704497)
+![PKoMD](https://img.yxbao.com/game/201706/20/c26f20db3e.jpg)<br/>
+A storytelling indie game that shows the collapse and the redemption of a person who suffers depression.
+#### Analysis (What can be learned from it):
+- The way how the story is told, started from the interior scene, driven by interaction
+- The character can interact with the environment, and the interaction changes along with the emotion/mood
+- The low-poly art style and the top-down view
+
+_2. [Unheard](https://www.youtube.com/watch?v=QzA3apRSHww)<br/>_
+![Unheard](https://cdn.cloudflare.steamstatic.com/steam/apps/942970/extras/en_2.jpg?t=1617332858)
+![Unheard2](https://assets2.rockpapershotgun.com/unheard_Y4jD7KC.jpg/BROK/resize/880%3E/format/jpg/quality/80/unheard_Y4jD7KC.jpg)<br/>
+Non-linear storytelling detective game, puzzle game, the clues are in the recorded conversation.
+#### Analysis/ what can be learned from it：
+- art style & UI, the top-down
+- This one is not heavy on in-game interaction (could be a way to avoid too much
+technical stuff)
+
+### ➢ Key Design Questions.
+By analyzing design precedents and brainstorming, I figured out the key design questions:
+* What would be the perfect metaphor for procrastination? How to playfully embody the concept of Procrastination? In what small way can the essence of procrastination be captured and put into the game?<br/>
+In other words, the problem of the previous demo is: 
 
 
-
- ### Week 3
- ### Week 4
- ### Week 5
+ ## Week 3
+ ## Week 4
+ ## Week 5
 
  ### Week 6
 (lv1)
