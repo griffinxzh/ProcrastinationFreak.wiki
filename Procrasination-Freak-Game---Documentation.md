@@ -78,16 +78,55 @@ To answer the design questions from last week, "What part of procrastination sho
 
 ----------
  ## Week 4
+### ➢ More Design Precedents
+_3. [Florence](https://www.youtube.com/watch?v=qYU-7Y_vM9s&t=105s)<br/>_
+![Florence](https://upload.wikimedia.org/wikipedia/en/e/e6/Florence_Preview_Image.jpg)![Florence2](https://gdconf.com/sites/default/files/florence.jpg)<br/>
+#### Analysis/what can be learned：
+Florence is more like a interactive storybook than a game. In Florence, there's no win or lose, whatever the player do won't change the ending of the story. However, it still offers great immersive experience even it's a mobile based app instead of VR.What is intriguing is the INTERACTION itself, the way how players are guide through the story, as well as the EMOTION the story conveys.
+
+_4. [Try not to Fart](https://www.youtube.com/watch?v=hrdQCcFUb10&t=326s)_<br/>
+![fart](https://www.honestgamers.com/images/assets/58/T/40754/1.jpg)<br/>
+It's an Xbox game. The interaction is fun, players has to press and hold multiple buttons on the controller to "not fart", which is a humorous and apt metaphor. 
+
+_5. [Incredible Crisis](https://www.youtube.com/watch?v=2CjJgJFUa-A&t=1511s)_<br/>
+![IC](https://lh3.googleusercontent.com/proxy/KbrFZJEzIHu2mxCTMWByEc35uhfT_4GBjVMN7MTH7ahoOIi4K_SB1zx9LJ7tdgoDybB7F-He6vYIt5c2CFs6-MPWp8Tvt29wtQ)
+![IC2](https://gamefabrique.com/storage/screenshots/ps/incredible-crisis-03.png)<br/>
+A bunch of mini games tells the story of the crazy life of an ordinary person. The game is level based. 
+
+
 ### ➢ General Storyline
+![flow](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/flow.png?raw=true)
+- Try not to procrastinate to unlock more levels, or the game ends. Make it hard so no one is a perfect player. Ending: you made it! 9 days with no procrastination.
+- In each level, players are lured to procrastinate. There are multiple ways to lure people into making wrong decisions(procrastinate), for example, make the button flys away and unable to click on.
+- 2 storylines. Normal/Procrastinate. The Procrastinate line contains multiple mini-games. Draw the inevitable outcomes(final scene).
+- Snake and Ladders: if the player lost at the last step, he would lose more than the last step, but also the previous steps he walked. (Procrastinators become lonely spectators in their own lives)
 
-
+----------
  ## Week 5
+### ➢ Level Design
+(some level design brainstorming sketches)
+![brainstorming](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/brainstorming.jpg?raw=true)
 
+### ➢ Design Questions
+
+What will happen if the player fails
+- Enter into another dimension? But what is next?
+
+
+The game structure of Incredible Crisis would be a great fit for my project, and it would be a great idea to create a bunch of mini-games based on procrastinating behavior. So I created the second version of my game structure.
+
+----------
  ## Week 6
 (lv1)
+----------
  ## Week 7
+----------
  ## Week 8
+----------
  ## Week 9
+----------
  ## Week 10
+----------
  ## Week 11
+----------
  ## Week 12
