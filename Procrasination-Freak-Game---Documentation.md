@@ -233,4 +233,4 @@ Wrote the conversation between the player and the procrastinator. Still, in orde
 * Decorated the Twine file with HTML+CSS.
 
 #### Art:
-Add game art, sound effects and background music to all 3 levels.
+Added game art, sound effects and background music to all 3 levels.
