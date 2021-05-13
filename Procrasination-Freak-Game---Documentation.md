@@ -31,7 +31,9 @@ However as the iteration goes on, more problems are revealed. The game structure
 ----------
  ## Week 2
 ### ➢ Peer Feedback
-I did a post-mortem to my abandoned demo, and a peer shared some valuable insights to the demo: Since that the goal is to avoid distraction, what really matters is defining HOW HARD it is to avoid the obstacles.
+As this point, the old thoughts didn't work, and the project is stuck. I made a big decision to start over. After discussing with my classmates, I got some valuable feedback:
+- The obstacle in the game mechanism is [distractions], what is important is to define HOW HARD to avoid the distractions.
+- The project needs a stronger way to convey the message “procrastination is bad”, the current one is functional but not strong enough (For example you wasted how much time on something unnecessary).
 
 ### ➢ More Design Precedents
 The brainstorming paused. I tried to seek inspiration from more design precedents.<br/>
@@ -56,24 +58,29 @@ technical stuff)
 ### ➢ Key Design Questions
 By analyzing design precedents and brainstorming, I figured out the key design questions:
 * What would be the perfect metaphor for procrastination? How to playfully embody the concept of Procrastination? In what small way can the essence of procrastination be captured and put into the game?<br/>
-In other words, the problem of the [previous demo](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-game-structure-1) is: the game mechanism was supposed to convey the unique idea of "procrastination", but it didn't. The "be absorbed to something" mechanism is replaceable, it could be fit to other themes(for example, a spaceship gets absorbed into a black hole), thus it was dull.
+_In other words, the problem of the [previous demo](https://github.com/griffinxzh/ProcrastinationFreak/wiki/Procrasination-Freak-Game---Documentation#-game-structure-1) is: the game mechanism was supposed to convey the unique idea of "procrastination", but it didn't. The "be absorbed to something" mechanism is replaceable, it could be fit to other themes(for example, a spaceship gets absorbed into a black hole), thus it was dull._
+* What part of procrastination should be embedded in the game? What shouldn't? Should the reason for procrastination be explained in the game or not? In what way?
+
 
 ----------
 
  ## Week 3
-All previous demos were abandoned and the project is restarted.
+All previous demos were abandoned and the project was restarted.
 ### ➢ Key Elements
 * Capture "procrastination" in a SMALL way。
 * Convey the emotion. Convey the idea "don't procrastinate" in an ABSURD AND HUMOROUS way.
 ### ➢ General Idea
 * To lure the player into making wrong decisions(trap). In real-life scenes, people make small UNCONSCIOUS decisions to procrastinate.
-* Make things CONTRARY TO COMMON SENSE. [Cat Mario](https://www.youtube.com/results?search_query=cat+mario) is a good reference.
+* Make things CONTRARY TO COMMON SENSE. [Cat Mario](https://www.youtube.com/results?search_query=cat+mario) is a good reference.<br/>
+![sketch1](https://github.com/griffinxzh/PF-microsite/blob/main/documentation%20IMG/sketch1.jpg?raw=true)<br/>
 
+To answer the design questions from last week, "What part of procrastination should be embedded in the game? What shouldn't? Should the reason for procrastination be explained in the game or not? In what way?", the answer is, emphasizes the procrastinator's behavior instead of the psychology.
 
-
-
-
+----------
  ## Week 4
+### ➢ General Storyline
+
+
  ## Week 5
 
  ## Week 6
